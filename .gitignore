@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+Compatibility-Report.txt
+PreviousCursorSettings.json
+Wanzhou-Pixel-Polished-Preview.png
+Wanzhou-Pixel-Polished-Motion.gif
+/Wanzhou-Pixel-Cursors-v4-Polished.zip

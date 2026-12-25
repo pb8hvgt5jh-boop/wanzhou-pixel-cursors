@@ -1,0 +1,1365 @@
+{
+  "checks": {
+    "Multi/AppStarting.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ],
+        "48": [
+          2,
+          2
+        ],
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single48/AppStarting.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "48": [
+          2,
+          2
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single32/AppStarting.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/AppStarting.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single96/AppStarting.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "96": [
+          4,
+          4
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Multi/Arrow.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 9,
+      "duration_s": 1.717,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ],
+        "48": [
+          2,
+          2
+        ],
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single48/Arrow.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 9,
+      "duration_s": 1.717,
+      "hotspots": {
+        "48": [
+          2,
+          2
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single32/Arrow.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 9,
+      "duration_s": 1.717,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single64/Arrow.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 9,
+      "duration_s": 1.717,
+      "hotspots": {
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single96/Arrow.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 9,
+      "duration_s": 1.717,
+      "hotspots": {
+        "96": [
+          4,
+          4
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Multi/Crosshair.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          4,
+          9
+        ],
+        "48": [
+          6,
+          14
+        ],
+        "64": [
+          9,
+          19
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single48/Crosshair.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "48": [
+          6,
+          14
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single32/Crosshair.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          4,
+          9
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single64/Crosshair.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "64": [
+          9,
+          19
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single96/Crosshair.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "96": [
+          12,
+          28
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Multi/Hand.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "32": [
+          3,
+          1
+        ],
+        "48": [
+          5,
+          2
+        ],
+        "64": [
+          7,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single48/Hand.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "48": [
+          5,
+          2
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single32/Hand.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "32": [
+          3,
+          1
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single64/Hand.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "64": [
+          7,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single96/Hand.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "96": [
+          10,
+          4
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Multi/Help.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ],
+        "48": [
+          2,
+          2
+        ],
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single48/Help.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "48": [
+          2,
+          2
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single32/Help.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          1,
+          1
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single64/Help.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "64": [
+          3,
+          3
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single96/Help.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "96": [
+          4,
+          4
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Multi/IBeam.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          4,
+          11
+        ],
+        "48": [
+          6,
+          17
+        ],
+        "64": [
+          9,
+          23
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single48/IBeam.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "48": [
+          6,
+          17
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single32/IBeam.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "32": [
+          4,
+          11
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single64/IBeam.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "64": [
+          9,
+          23
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Single96/IBeam.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 5,
+      "duration_s": 1.0,
+      "hotspots": {
+        "96": [
+          12,
+          34
+        ]
+      },
+      "distinct_48_or_native": 2
+    },
+    "Multi/NWPen.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 7,
+      "duration_s": 1.15,
+      "hotspots": {
+        "32": [
+          1,
+          17
+        ],
+        "48": [
+          2,
+          26
+        ],
+        "64": [
+          3,
+          35
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single48/NWPen.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 7,
+      "duration_s": 1.15,
+      "hotspots": {
+        "48": [
+          2,
+          26
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single32/NWPen.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 7,
+      "duration_s": 1.15,
+      "hotspots": {
+        "32": [
+          1,
+          17
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single64/NWPen.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 7,
+      "duration_s": 1.15,
+      "hotspots": {
+        "64": [
+          3,
+          35
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Single96/NWPen.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 7,
+      "duration_s": 1.15,
+      "hotspots": {
+        "96": [
+          4,
+          52
+        ]
+      },
+      "distinct_48_or_native": 5
+    },
+    "Multi/No.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 10,
+      "duration_s": 1.183,
+      "hotspots": {
+        "32": [
+          4,
+          6
+        ],
+        "48": [
+          6,
+          9
+        ],
+        "64": [
+          9,
+          13
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single48/No.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 10,
+      "duration_s": 1.183,
+      "hotspots": {
+        "48": [
+          6,
+          9
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single32/No.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 10,
+      "duration_s": 1.183,
+      "hotspots": {
+        "32": [
+          4,
+          6
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/No.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 10,
+      "duration_s": 1.183,
+      "hotspots": {
+        "64": [
+          9,
+          13
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single96/No.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 10,
+      "duration_s": 1.183,
+      "hotspots": {
+        "96": [
+          12,
+          18
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Multi/Person.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "32": [
+          4,
+          1
+        ],
+        "48": [
+          6,
+          2
+        ],
+        "64": [
+          9,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single48/Person.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "48": [
+          6,
+          2
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single32/Person.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "32": [
+          4,
+          1
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single64/Person.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "64": [
+          9,
+          3
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single96/Person.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 11,
+      "duration_s": 1.283,
+      "hotspots": {
+        "96": [
+          12,
+          4
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Multi/Pin.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          12
+        ],
+        "48": [
+          6,
+          19
+        ],
+        "64": [
+          9,
+          26
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single48/Pin.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "48": [
+          6,
+          19
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single32/Pin.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          12
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/Pin.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "64": [
+          9,
+          26
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single96/Pin.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "96": [
+          12,
+          38
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Multi/SizeAll.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ],
+        "48": [
+          6,
+          15
+        ],
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single48/SizeAll.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "48": [
+          6,
+          15
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single32/SizeAll.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single64/SizeAll.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single96/SizeAll.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "96": [
+          12,
+          30
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Multi/SizeNESW.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ],
+        "48": [
+          6,
+          15
+        ],
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single48/SizeNESW.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "48": [
+          6,
+          15
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single32/SizeNESW.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single64/SizeNESW.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single96/SizeNESW.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "96": [
+          12,
+          30
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Multi/SizeNS.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ],
+        "48": [
+          6,
+          15
+        ],
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single48/SizeNS.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "48": [
+          6,
+          15
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single32/SizeNS.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/SizeNS.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single96/SizeNS.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "96": [
+          12,
+          30
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Multi/SizeNWSE.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ],
+        "48": [
+          6,
+          15
+        ],
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single48/SizeNWSE.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "48": [
+          6,
+          15
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single32/SizeNWSE.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single64/SizeNWSE.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Single96/SizeNWSE.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "96": [
+          12,
+          30
+        ]
+      },
+      "distinct_48_or_native": 3
+    },
+    "Multi/SizeWE.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ],
+        "48": [
+          6,
+          15
+        ],
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single48/SizeWE.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "48": [
+          6,
+          15
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single32/SizeWE.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "32": [
+          4,
+          10
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single64/SizeWE.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "64": [
+          9,
+          21
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Single96/SizeWE.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.533,
+      "hotspots": {
+        "96": [
+          12,
+          30
+        ]
+      },
+      "distinct_48_or_native": 4
+    },
+    "Multi/UpArrow.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          2
+        ],
+        "48": [
+          7,
+          2
+        ],
+        "64": [
+          9,
+          3
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single48/UpArrow.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "48": [
+          7,
+          2
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single32/UpArrow.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "32": [
+          4,
+          2
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/UpArrow.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "64": [
+          9,
+          3
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single96/UpArrow.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 12,
+      "duration_s": 1.117,
+      "hotspots": {
+        "96": [
+          14,
+          4
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Multi/Wait.ani": {
+      "sizes": [
+        32,
+        48,
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.8,
+      "hotspots": {
+        "32": [
+          4,
+          5
+        ],
+        "48": [
+          6,
+          7
+        ],
+        "64": [
+          9,
+          10
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single48/Wait.ani": {
+      "sizes": [
+        48
+      ],
+      "frames": 8,
+      "duration_s": 0.8,
+      "hotspots": {
+        "48": [
+          6,
+          7
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single32/Wait.ani": {
+      "sizes": [
+        32
+      ],
+      "frames": 8,
+      "duration_s": 0.8,
+      "hotspots": {
+        "32": [
+          4,
+          5
+        ]
+      },
+      "distinct_48_or_native": 6
+    },
+    "Single64/Wait.ani": {
+      "sizes": [
+        64
+      ],
+      "frames": 8,
+      "duration_s": 0.8,
+      "hotspots": {
+        "64": [
+          9,
+          10
+        ]
+      },
+      "distinct_48_or_native": 8
+    },
+    "Single96/Wait.ani": {
+      "sizes": [
+        96
+      ],
+      "frames": 8,
+      "duration_s": 0.8,
+      "hotspots": {
+        "96": [
+          12,
+          14
+        ]
+      },
+      "distinct_48_or_native": 8
+    }
+  },
+  "native_windows_validation": "Installer tests on actual Windows before changes"
+}
